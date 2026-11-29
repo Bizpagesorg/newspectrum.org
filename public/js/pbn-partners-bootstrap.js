@@ -1,0 +1,2 @@
+/* Central partner section; one authoritative feed on Bizpages. */
+(()=>{const s=document.createElement('script');s.async=true;s.src=(location.hostname.endsWith('.local')?'http://bizpages.org.local':'https://bizpages.org')+'/pbn-partners/handler.js';s.onerror=()=>{document.querySelectorAll('[data-partner-feed]').forEach(n=>{const p=n.querySelector('.partner-news__status');if(p)p.textContent=document.documentElement.lang.startsWith('ru')?'Партнёрские материалы временно недоступны.':'Partner articles are temporarily unavailable.';});};document.head.append(s);})();
